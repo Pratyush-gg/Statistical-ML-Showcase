@@ -1,0 +1,17 @@
+# Archives
+*.zip
+*.rar
+
+# Datasets
+**/data/
+*.npz
+*.gz
+*-ubyte
+
+# Python cache & IDEs
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.idea/
+.vscode/
