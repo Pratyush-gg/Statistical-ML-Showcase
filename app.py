@@ -124,7 +124,7 @@ if topic == "Discriminant Analysis & Projections":
         ax[1].set_title("FDA 2D Projection")
         ax[1].legend(prop={'size': 8})
         ax[1].grid(True, linestyle="--", alpha=0.5)
-        st.pyplot(fig, use_container_width=False)
+        st.pyplot(fig, width="content")
 
     with col2:
         st.write("### t-SNE 2D Clustering")
@@ -140,7 +140,7 @@ if topic == "Discriminant Analysis & Projections":
         ax_tsne.set_title("t-SNE Projection")
         ax_tsne.legend(prop={'size': 8})
         ax_tsne.grid(True, linestyle="--", alpha=0.5)
-        st.pyplot(fig_tsne, use_container_width=False)
+        st.pyplot(fig_tsne, width="content")
 
     st.write("### Classification Accuracy in Reduced Spaces")
     st.table({
@@ -241,7 +241,7 @@ elif topic == "Regularization & Ensembles":
         ax[1].set_title("Lasso Coefficients Paths (L1)")
         ax[1].set_xlabel("Regularization Lambda")
         ax[1].grid(True, linestyle="--", alpha=0.5)
-        st.pyplot(fig, use_container_width=False)
+        st.pyplot(fig, width="content")
 
     with tab_forest:
         st.info("""
@@ -281,7 +281,7 @@ elif topic == "Regularization & Ensembles":
         ax_stump.set_ylabel("Predicted Value")
         ax_stump.legend(prop={'size': 8})
         ax_stump.grid(True, linestyle="--", alpha=0.5)
-        st.pyplot(fig_stump, use_container_width=False)
+        st.pyplot(fig_stump, width="content")
 
 elif topic == "Boosting & Perceptron Learning":
     st.header("Boosting & Perceptron Learning")
@@ -311,7 +311,7 @@ elif topic == "Boosting & Perceptron Learning":
             ax_ada.set_xlabel("Number of Stumps")
             ax_ada.set_ylabel("Validation Accuracy (%)")
             ax_ada.grid(True, linestyle="--", alpha=0.5)
-            st.pyplot(fig_ada, use_container_width=False)
+            st.pyplot(fig_ada, width="content")
             st.write("Final AdaBoost Test Accuracy: **96.80%**")
 
         with col2:
@@ -326,7 +326,7 @@ elif topic == "Boosting & Perceptron Learning":
             ax_gbm.set_ylabel("Validation MSE")
             ax_gbm.legend(prop={'size': 8})
             ax_gbm.grid(True, linestyle="--", alpha=0.5)
-            st.pyplot(fig_gbm, use_container_width=False)
+            st.pyplot(fig_gbm, width="content")
             st.write("Best Test MSE: **0.1402** (at eta = 0.01)")
 
     with tab_perceptron:
@@ -395,7 +395,7 @@ elif topic == "Boosting & Perceptron Learning":
             ax_bound.set_title(f"Boundary at Epoch {epoch_to_show}")
             ax_bound.legend(prop={'size': 8})
             ax_bound.grid(True, linestyle="--", alpha=0.5)
-            st.pyplot(fig_bound, use_container_width=False)
+            st.pyplot(fig_bound, width="content")
 
         with col2_p:
             fig_mis, ax_mis = plt.subplots(figsize=(4.5, 3.5))
@@ -406,7 +406,7 @@ elif topic == "Boosting & Perceptron Learning":
             ax_mis.set_title("Training Convergence Curve")
             ax_mis.legend(prop={'size': 8})
             ax_mis.grid(True, linestyle="--", alpha=0.5)
-            st.pyplot(fig_mis, use_container_width=False)
+            st.pyplot(fig_mis, width="content")
 
             if epoch_to_show == len(misclassified) and misclassified[-1] == 0:
                 st.success("Perceptron successfully converged!")
